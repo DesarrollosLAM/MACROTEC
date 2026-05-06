@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Botoneras | MACROTEC Ascensores</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    color:#000;
+}
+header{
+    background:#1a1a1a;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#fff;
+}
+.logo span{
+    color:#ff5a00;
+}
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#ff5a00;
+}
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+h2{
+    font-size:34px;
+    margin-bottom:20px;
+}
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:12px 30px;
+    background:#ff5a00;
+    color:#fff;
+    text-decoration:none;
+    border-radius:4px;
+}
+.btn:hover{
+    background:#cc4700;
+}
+footer{
+    background:#1a1a1a;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:60px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">MACROTEC <span>ASCENSORES</span></div>
+<nav>
+<a href="index.html">Inicio</a>
+<a href="controles.html">Controles</a>
+<a href="botoneras.html">Botoneras</a>
+<a href="indicadores.html">Indicadores</a>
+<a href="accesorios.html">Accesorios</a>
+<a href="obras.html">Obras y Referencias</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+</header>
+
+<section>
+<h2>Botoneras</h2>
+<p>Fabricación y provisión de botoneras de cabina y palier en acero inoxidable, antivandálicas y personalizadas según proyecto.</p>
+<a href="index.html" class="btn">Volver a Inicio</a>
+</section>
+
+<footer>
+© 2026 MACROTEC Ascensores
+</footer>
+
+</body>
+</html>
